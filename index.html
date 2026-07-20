@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aybüke & Rory — 30 Ağustos 2026, Eskişehir</title>
+<meta name="description" content="Aybüke & Rory düğünü — 30 Ağustos 2026, Es Bahçe, Eskişehir. Wedding of Aybüke & Rory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --forest:#1d3a2a;
+    --forest-mid:#2e5741;
+    --forest-light:#e8efe9;
+    --cream:#faf7f1;
+    --gold:#b99a5b;
+    --bordeaux:#6e1423;
+    --bordeaux-light:#f6e9eb;
+    --ink:#22302a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Jost',sans-serif;color:var(--ink);background:var(--cream);line-height:1.65}
+  h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:500;color:var(--forest)}
+
+  /* Language toggle: body.lang-en hides .tr, shows .en */
+  .en{display:none}
+  body.lang-en .en{display:revert}
+  body.lang-en .tr{display:none}
+
+  nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;
+      padding:14px 22px;background:rgba(250,247,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid #e5dfd2}
+  nav .brand{font-family:'Cormorant Garamond',serif;font-size:1.25rem;color:var(--forest);text-decoration:none}
+  nav .links{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+  nav .links a{color:var(--ink);text-decoration:none;font-size:.85rem;letter-spacing:.06em;text-transform:uppercase}
+  nav .links a:hover{color:var(--forest-mid)}
+  .lang-btn{border:1px solid var(--forest);background:none;color:var(--forest);padding:4px 12px;border-radius:20px;
+      cursor:pointer;font-family:'Jost',sans-serif;font-size:.8rem;letter-spacing:.05em}
+  .lang-btn:hover{background:var(--forest);color:#fff}
+
+  header{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+      padding:110px 20px 60px;background:linear-gradient(rgba(29,58,42,.35),rgba(29,58,42,.55)),url('924010BC-28B7-464D-A958-25F3D379F867.jpg') center 30%/cover no-repeat}
+  header .kicker{color:#f0e9da;letter-spacing:.35em;text-transform:uppercase;font-size:.8rem;font-weight:300}
+  header h1{color:#fff;font-size:clamp(2.6rem,8vw,5rem);margin:.3em 0 .2em;font-weight:500}
+  header .date{color:#f0e9da;font-size:clamp(1rem,3vw,1.35rem);letter-spacing:.12em}
+  header .btn{margin-top:34px}
+
+  .btn{display:inline-block;background:var(--forest);color:#fff;text-decoration:none;padding:13px 34px;border-radius:32px;
+      letter-spacing:.08em;font-size:.9rem;text-transform:uppercase;border:1px solid var(--forest);transition:.2s}
+  .btn:hover{background:#fff;color:var(--forest)}
+  .btn.outline{background:transparent;color:#fff;border-color:#fff}
+  .btn.outline:hover{background:#fff;color:var(--forest)}
+
+  section{max-width:960px;margin:0 auto;padding:72px 22px}
+  .section-title{text-align:center;font-size:clamp(1.9rem,5vw,2.6rem);margin-bottom:10px}
+  .section-sub{text-align:center;color:#6b7a70;max-width:640px;margin:0 auto 44px;font-weight:300}
+  .rule{width:56px;height:2px;background:var(--gold);margin:14px auto 26px}
+
+  .story{text-align:center;max-width:680px;margin:0 auto;font-size:1.06rem;font-weight:300}
+
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:26px}
+  .card{background:#fff;border-radius:14px;padding:34px 30px;box-shadow:0 6px 24px rgba(29,58,42,.07);border-top:4px solid var(--forest)}
+  .card.kina{border-top-color:var(--bordeaux)}
+  .card h3{font-size:1.55rem;margin-bottom:4px}
+  .card.kina h3{color:var(--bordeaux)}
+  .card .when{font-size:1.02rem;color:var(--ink);margin:10px 0 2px;font-weight:400}
+  .card .where{color:#6b7a70;font-weight:300}
+  .card p{margin-top:12px;font-weight:300;font-size:.96rem}
+  .badge{display:inline-block;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;padding:3px 12px;border-radius:14px;
+      background:var(--forest-light);color:var(--forest-mid);margin-top:14px}
+  .card.kina .badge{background:var(--bordeaux-light);color:var(--bordeaux)}
+
+  .map-wrap{border-radius:14px;overflow:hidden;box-shadow:0 6px 24px rgba(29,58,42,.09);margin-top:30px}
+  .map-wrap iframe{display:block;width:100%;height:380px;border:0}
+  .address{text-align:center;margin-top:18px;font-weight:300}
+  .address a{color:var(--forest-mid)}
+
+  .rsvp{background:var(--forest);border-radius:20px;text-align:center;padding:64px 26px;color:#fff}
+  .rsvp h2{color:#fff}
+  .rsvp p{max-width:560px;margin:0 auto 8px;font-weight:300;color:#e7efe9}
+  .rsvp .deadline{font-size:.9rem;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin-top:10px}
+  .rsvp .btn{background:#fff;color:var(--forest);border-color:#fff;margin-top:26px}
+  .rsvp .btn:hover{background:transparent;color:#fff}
+
+  .travel-opt{background:#fff;border-radius:14px;padding:30px;box-shadow:0 6px 24px rgba(29,58,42,.07);margin-bottom:22px}
+  .travel-opt h3{font-size:1.3rem;display:flex;align-items:center;gap:10px}
+  .travel-opt .num{display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;
+      background:var(--forest);color:#fff;font-family:'Jost',sans-serif;font-size:.95rem;flex-shrink:0}
+  .travel-opt p{margin-top:10px;font-weight:300;font-size:.97rem}
+  .travel-opt .tag{font-size:.78rem;color:#6b7a70;letter-spacing:.04em;margin-top:8px;display:block}
+  .tips{background:var(--forest-light);border-radius:14px;padding:28px 30px;margin-top:8px}
+  .tips h3{font-size:1.2rem;margin-bottom:10px}
+  .tips ul{list-style:none}
+  .tips li{padding:7px 0 7px 26px;position:relative;font-weight:300;font-size:.96rem}
+  .tips li::before{content:"✦";position:absolute;left:0;color:var(--gold)}
+
+  .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .gallery img{width:100%;height:340px;object-fit:cover;border-radius:14px;display:block}
+  .gallery img.tall{object-position:center 25%}
+
+  .photos-note{background:#fff;border-radius:14px;padding:34px;box-shadow:0 6px 24px rgba(29,58,42,.07);text-align:center}
+  .photos-note p{font-weight:300;max-width:600px;margin:8px auto 0}
+
+  footer{text-align:center;padding:56px 20px 44px;background:var(--forest);color:#cfe0d5}
+  footer .names{font-family:'Cormorant Garamond',serif;font-size:1.7rem;color:#fff}
+  footer .small{font-size:.85rem;font-weight:300;margin-top:10px}
+
+  @media(max-width:640px){
+    nav .links a:not(.lang-keep){display:none}
+    .gallery img{height:280px}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="brand" href="#top">A &amp; R</a>
+  <div class="links">
+    <a href="#program"><span class="tr">Program</span><span class="en">Schedule</span></a>
+    <a href="#konum"><span class="tr">Konum</span><span class="en">Venue</span></a>
+    <a href="#rsvp">RSVP</a>
+    <a href="#ulasim"><span class="tr">Ulaşım</span><span class="en">Getting There</span></a>
+    <button class="lang-btn lang-keep" onclick="toggleLang()" id="langBtn">EN</button>
+  </div>
+</nav>
+
+<header id="top">
+  <p class="kicker"><span class="tr">Evleniyoruz… bir kez daha!</span><span class="en">We're getting married… again!</span></p>
+  <h1>Aybüke &amp; Rory</h1>
+  <p class="date"><span class="tr">30 Ağustos 2026 · Eskişehir</span><span class="en">30 August 2026 · Eskişehir, Türkiye</span></p>
+  <a class="btn outline" href="#rsvp"><span class="tr">Katılımını Bildir</span><span class="en">RSVP</span></a>
+</header>
+
+<section>
+  <h2 class="section-title"><span class="tr">Hikayemiz</span><span class="en">Our Story</span></h2>
+  <div class="rule"></div>
+  <p class="story tr">
+    Geçtiğimiz aylarda Hollanda'da, sevdiklerimizden küçük bir grubun tanıklığında resmi olarak evlendik.
+    Şimdi sıra bu mutluluğu ailemizle, akrabalarımızla ve dostlarımızla Türkiye'de kutlamakta!
+    29 Ağustos'ta kına gecemizde, 30 Ağustos'ta ise Eskişehir'in yeşilliği içinde düğünümüzde sizi de aramızda görmekten mutluluk duyarız.
+  </p>
+  <p class="story en">
+    A few months ago we officially tied the knot in a small, intimate ceremony in the Netherlands.
+    Now it's time to celebrate with our family and friends in Türkiye!
+    Join us for the henna night on 29 August and our wedding celebration on 30 August, surrounded by greenery in Eskişehir.
+  </p>
+</section>
+
+<section id="program">
+  <h2 class="section-title"><span class="tr">Program</span><span class="en">Schedule</span></h2>
+  <div class="rule"></div>
+  <div class="cards">
+    <div class="card kina">
+      <h3><span class="tr">Kına Gecesi</span><span class="en">Henna Night</span></h3>
+      <p class="when"><span class="tr">29 Ağustos 2026, Cumartesi · 18:00</span><span class="en">Saturday, 29 August 2026 · 6:00 PM</span></p>
+      <p class="where"><span class="tr">Aile evimizin bahçesi, Eskişehir</span><span class="en">Family home garden, Eskişehir</span></p>
+      <p class="tr">Adres bilgisi davetlilere özeldir; kurulacak WhatsApp grubu üzerinden iletilecektir.</p>
+      <p class="en">The address is shared privately with guests — we'll send it via the wedding WhatsApp group. The henna night is a traditional Turkish pre-wedding celebration with music, dancing and (of course) henna!</p>
+      <span class="badge"><span class="tr">Davetlilere özel adres</span><span class="en">Address shared privately</span></span>
+    </div>
+    <div class="card">
+      <h3><span class="tr">Düğün</span><span class="en">Wedding</span></h3>
+      <p class="when"><span class="tr">30 Ağustos 2026, Pazar · 18:00</span><span class="en">Sunday, 30 August 2026 · 6:00 PM</span></p>
+      <p class="where">Es Bahçe · Odunpazarı, Eskişehir</p>
+      <p class="tr">Düğünümüz yemeklidir. Kıyafet kuralımız yok — kendinizi en rahat ve mutlu hissettiğiniz şıklıkta gelin, amacımız hep birlikte doyasıya eğlenmek!</p>
+      <p class="en">Dinner will be served. There is no dress code — wear whatever makes you feel comfortable and celebratory. Our only wish is that you enjoy the evening with us!</p>
+      <span class="badge"><span class="tr">Yemeklidir</span><span class="en">Dinner served</span></span>
+    </div>
+  </div>
+</section>
+
+<section id="konum">
+  <h2 class="section-title"><span class="tr">Düğün Mekanı</span><span class="en">The Venue</span></h2>
+  <div class="rule"></div>
+  <p class="section-sub">
+    <span class="tr">Es Bahçe, Eskişehir'in Karabayır Bağları'nda, doğa manzarasına karşı bir kır düğünü mekanı.</span>
+    <span class="en">Es Bahçe is a garden wedding venue set among the vineyards of Karabayır, overlooking the Eskişehir countryside.</span>
+  </p>
+  <div class="map-wrap">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3067.1823038097436!2d30.433998476402763!3d39.75801509546685!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14cc172ca66e224d%3A0xdf12f6fe83471221!2zRXNiYWjDp2UgUmVzdG9yYW4gRMO8xJ_DvG4gU2Fsb251!5e0!3m2!1str!2str!4v1731523893947!5m2!1str!2str"
+      loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Es Bahçe map"></iframe>
+  </div>
+  <p class="address">
+    Es Bahçe — Orhangazi Mah., Karabayır Bağları 11. Durak, Ziraat Cd. No:191, Odunpazarı / Eskişehir<br>
+    <a href="https://maps.google.com/?q=Esbah%C3%A7e+Restoran+D%C3%BC%C4%9F%C3%BCn+Salonu+Eski%C5%9Fehir" target="_blank" rel="noopener">
+      <span class="tr">Google Haritalar'da aç</span><span class="en">Open in Google Maps</span>
+    </a>
+  </p>
+</section>
+
+<section>
+  <div class="rsvp" id="rsvp">
+    <h2 class="section-title" style="color:#fff">RSVP</h2>
+    <p class="tr">Hazırlıklarımızı planlayabilmemiz için lütfen katılım durumunuzu aşağıdaki formdan bildirin. Formda kişi sayısını ve kına ile düğüne ayrı ayrı katılım durumunuzu soruyoruz.</p>
+    <p class="en">Please let us know if you can make it using the form below — it asks how many of you are coming and whether you'll join the henna night, the wedding, or both.</p>
+    <p class="deadline"><span class="tr">Son yanıt tarihi: 23 Ağustos 2026</span><span class="en">Please reply by 23 August 2026</span></p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSf7Q6MKevVjObYZVwn-iP9uePNsxjih4PzfzTZRGFEc4SdxEw/viewform" target="_blank" rel="noopener"><span class="tr">Formu Doldur</span><span class="en">Fill in the form</span></a>
+  </div>
+</section>
+
+<section id="ulasim">
+  <h2 class="section-title"><span class="tr">Eskişehir'e Ulaşım</span><span class="en">Getting to Eskişehir</span></h2>
+  <div class="rule"></div>
+  <p class="section-sub">
+    <span class="tr">Şehir dışından ve yurt dışından gelecek misafirlerimiz için önerdiğimiz rotalar:</span>
+    <span class="en">Eskişehir has no international airport, but it's easy to reach from Istanbul. Here are the routes we recommend:</span>
+  </p>
+
+  <div class="travel-opt">
+    <h3><span class="num">1</span><span class="tr">İstanbul üzerinden hızlı trenle (önerimiz)</span><span class="en">Via Istanbul + high-speed train (our favourite)</span></h3>
+    <p class="tr">İstanbul'a uçun, birkaç gün şehri gezin, ardından YHT (Yüksek Hızlı Tren) ile yaklaşık 2–3 saatte Eskişehir'e ulaşın. Trenler Söğütlüçeşme, Pendik ve Halkalı istasyonlarından kalkıyor. Biletler tcddtasimacilik.gov.tr veya obilet üzerinden alınabilir.</p>
+    <p class="en">Fly into Istanbul (IST or SAW), spend a couple of days exploring the city, then take the YHT high-speed train to Eskişehir (~2–3 hours). Trains depart from Söğütlüçeşme, Pendik and Halkalı stations — Pendik is very convenient if you land at Sabiha Gökçen (SAW). Book tickets at <em>tcddtasimacilik.gov.tr</em> (English available) or via the <em>obilet</em> app.</p>
+    <span class="tag"><span class="tr">✦ Konforlu ve manzaralı — biletleri erken alın!</span><span class="en">✦ Comfortable and scenic — book early, seats sell out!</span></span>
+  </div>
+
+  <div class="travel-opt">
+    <h3><span class="num">2</span><span class="tr">Sabiha Gökçen → otobüsle (Bursa aktarmalı)</span><span class="en">Sabiha Gökçen → intercity bus (via Bursa)</span></h3>
+    <p class="tr">Sabiha Gökçen'e inip otobüsle Bursa'ya, oradan aktarmayla Eskişehir'e geçebilirsiniz. Alternatif olarak İstanbul otogarlarından Eskişehir'e direkt otobüsler de mevcut (~4–5 saat).</p>
+    <p class="en">Land at Sabiha Gökçen (SAW), take a bus to Bursa, then transfer to a Bursa–Eskişehir bus (~2.5 hours). There are also direct Istanbul–Eskişehir buses (~4–5 hours). Turkish intercity buses are comfortable, air-conditioned and cheap — book via the <em>obilet</em> app or at the station.</p>
+    <span class="tag"><span class="tr">✦ Ekonomik seçenek</span><span class="en">✦ The budget-friendly option</span></span>
+  </div>
+
+  <div class="travel-opt">
+    <h3><span class="num">3</span><span class="tr">Havalimanından araç kiralama</span><span class="en">Rent a car at the airport</span></h3>
+    <p class="tr">Her iki İstanbul havalimanından da araç kiralayıp yaklaşık 3,5–4 saatte Eskişehir'e sürebilirsiniz. Otoyol (HGS) ücretlerini kiralama firmasına sormayı unutmayın.</p>
+    <p class="en">Car hire is available at both Istanbul airports; the drive to Eskişehir takes about 3.5–4 hours on good motorways. Ask the rental company about the HGS motorway toll pass. Driving gives you freedom to explore — Eskişehir itself is lovely to wander by car.</p>
+    <span class="tag"><span class="tr">✦ En esnek seçenek</span><span class="en">✦ The most flexible option</span></span>
+  </div>
+
+  <div class="tips">
+    <h3><span class="tr">Küçük ipuçları</span><span class="en">Good to know</span></h3>
+    <ul>
+      <li><span class="tr">30 Ağustos resmi tatildir (Zafer Bayramı) — tren ve otobüs biletlerinizi mümkün olduğunca erken alın.</span>
+          <span class="en">30 August is a national holiday in Türkiye (Victory Day) — book trains and buses as early as you can, they fill up fast.</span></li>
+      <li><span class="tr">Şehir içinde taksi için BiTaksi uygulamasını kullanabilirsiniz.</span>
+          <span class="en">Within Eskişehir, taxis are inexpensive — the BiTaksi app works well. The city centre is compact and walkable, with a tram network.</span></li>
+      <li><span class="tr">Konaklama için Odunpazarı ve şehir merkezi çevresindeki oteller hem düğün mekanına hem gezilecek yerlere yakındır.</span>
+          <span class="en">Most visitors from Europe can enter Türkiye visa-free or with a quick e-visa — check <em>evisa.gov.tr</em> for your country. Getting a Turkish eSIM (e.g. via Airalo) before you fly saves airport hassle.</span></li>
+      <li><span class="tr">Eskişehir'e gelmişken Odunpazarı evlerini ve Porsuk kıyısını gezmeyi ihmal etmeyin!</span>
+          <span class="en">For hotels, stay around the city centre / Odunpazarı — close to both the venue and Eskişehir's charming old town with its colourful Ottoman houses.</span></li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2 class="section-title"><span class="tr">Bizden Kareler</span><span class="en">A Few Moments</span></h2>
+  <div class="rule"></div>
+  <div class="gallery">
+    <img src="IMG_6935.JPEG" alt="Aybüke & Rory" class="tall">
+    <img src="924010BC-28B7-464D-A958-25F3D379F867.jpg" alt="Aybüke & Rory" class="tall">
+    <img src="E2DA5E70-4CB0-44B8-8C11-716DEF8C3753_1_102_o.JPEG" alt="Aybüke & Rory" class="tall">
+  </div>
+</section>
+
+<section>
+  <div class="photos-note">
+    <h2 class="section-title" style="font-size:1.8rem"><span class="tr">Fotoğraflarınızı Bizimle Paylaşın</span><span class="en">Share Your Photos</span></h2>
+    <div class="rule"></div>
+    <p class="tr">Düğün günü çektiğiniz fotoğraf ve videoları, masalardaki QR kodu okutarak veya aşağıdaki düğmeyle tek tıkla bizimle paylaşabilirsiniz — uygulama indirmenize gerek yok.</p>
+    <p class="en">Scan the QR codes on the tables — or use the button below — to upload your photos and videos to our shared album in seconds. No app needed.</p>
+    <a class="btn" style="margin-top:22px" href="https://script.google.com/macros/s/AKfycbxeiPuOA7wol69wcvgJjekseSuAWocndWeWS6RRWWQIGr8C2DiACggEhltGF3WfreAN/exec" target="_blank" rel="noopener"><span class="tr">Fotoğraf Yükle</span><span class="en">Upload Photos</span></a>
+  </div>
+</section>
+
+<footer>
+  <p class="names">Aybüke &amp; Rory</p>
+  <p class="small"><span class="tr">29–30 Ağustos 2026 · Eskişehir</span><span class="en">29–30 August 2026 · Eskişehir, Türkiye</span></p>
+  <p class="small"><span class="tr">Sizi aramızda görmek için sabırsızlanıyoruz ♡</span><span class="en">We can't wait to celebrate with you ♡</span></p>
+</footer>
+
+<script>
+function setLang(l){
+  document.body.classList.toggle('lang-en', l==='en');
+  document.documentElement.lang = l;
+  document.getElementById('langBtn').textContent = l==='en' ? 'TR' : 'EN';
+  try{localStorage.setItem('lang',l)}catch(e){}
+}
+function toggleLang(){
+  setLang(document.body.classList.contains('lang-en') ? 'tr' : 'en');
+}
+try{
+  var saved = localStorage.getItem('lang');
+  if(saved){ setLang(saved); }
+  else if(navigator.language && !navigator.language.startsWith('tr')){ setLang('en'); }
+}catch(e){}
+</script>
+</body>
+</html>
